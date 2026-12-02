@@ -4,22 +4,13 @@ id: litvis
 narrative-schemas:
   - ../../lectures/narrative-schemas/project.yml
 
-elm:
-  dependencies:
-    gicentre/elm-vegalite: latest
-    gicentre/tidy: latest
 ---
 
 @import "../../lectures/css/datavis.less"
 
-```elm {l=hidden}
-import Tidy exposing (..)
-import VegaLite exposing (..)
-```
-
 # Data Visualization Project Reflection
 
-{(whoami|} {|whoami)}
+{(whoami|} Girik Agrawalla · IN3030 Data Visualization · girik.agrawalla@city.ac.uk {|whoami)}
 
 {(task|}
 
@@ -29,7 +20,11 @@ You should complete this datavis project reflection document and submit it, alon
 
 ## User Tasks
 
-\*List **_all_** user tasks from your project proposal. If some tasks have changed, you **must** provide a rationale here for the change.\*
+- How do Formula 1 drivers perform relative to their teammates, and which drivers consistently outperform them? I want to compare points earned in eligible races, race head-to-head results and qualifying performance across seasons.
+- How does a driver’s performance relative to their teammates change over their career? I want to examine trends by age and experience, and identify possible periods of improvement, peak performance and decline.
+- How do different performance measures change our assessment of Formula 1 drivers? I want to explore whether rankings based on race results, qualifying and consistency agree, and how the rankings change when users adjust their relative importance.
+
+<!-- Record any changes or feedback in your own words. -->
 
 ## Design Alternatives
 
@@ -39,13 +34,20 @@ _Briefly reflect on design options you considered to cater to your users' tasks.
 
 _Include at least three manually drawn sketches to show alternatives you considered._
 
+<!-- Add each photograph here, identify its task, and write your own caption. Keep each image in this folder. -->
+
 ## Rationale for Final Design
 
 _Explain your rationale for the choices you ended up making in your final visual narrative. **IMPORTANT:** You must cite relevant literature or coursework material to support your choices._
 
 ## GenAI Disclosure
 
-_Include here details on any and all use of genAI. Make sure you abide by the University policy._
+| Tool | Work assisted in this draft |
+| --- | --- |
+| OpenAI Codex | Python data preparation and validation, generated Litvis data document, Elm/Vega-Lite charts and controls, technical chart labels and usage text, transfer of existing proposal questions, archive preparation. |
+| OpenAI Codex chat | Discussed possible chart types and consistency rules before the choices were made. |
+
+<!-- Complete and verify this disclosure in your own words, including any subsequent assistance. -->
 
 {(references|}
 

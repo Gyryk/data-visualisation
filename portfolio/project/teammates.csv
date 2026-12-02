@@ -9303,8 +9303,8 @@ season,round,grand_prix,team,driver,teammate,age,prior_starts,finish,teammate_fi
 2023,3,Australian Grand Prix,McLaren,Oscar Piastri,Lando Norris,21,2,8,6,4.0,8.0,0,0,0
 2023,3,Australian Grand Prix,Mercedes,George Russell,Lewis Hamilton,25,84,,,,,,1,
 2023,3,Australian Grand Prix,Mercedes,Lewis Hamilton,George Russell,38,312,,,,,,0,
-2023,3,Australian Grand Prix,Red Bull,Max Verstappen,Sergio Pérez,25,165,1,5,25.0,11.0,1,1,1
-2023,3,Australian Grand Prix,Red Bull,Sergio Pérez,Max Verstappen,33,237,5,1,11.0,25.0,0,0,0
+2023,3,Australian Grand Prix,Red Bull,Max Verstappen,Sergio Pérez,25,165,1,5,25.0,11.0,1,,1
+2023,3,Australian Grand Prix,Red Bull,Sergio Pérez,Max Verstappen,33,237,5,1,11.0,25.0,0,,0
 2023,3,Australian Grand Prix,Williams,Alexander Albon,Logan Sargeant,27,61,,,,,,1,
 2023,3,Australian Grand Prix,Williams,Logan Sargeant,Alexander Albon,22,2,,,,,,0,
 2023,4,Azerbaijan Grand Prix,Alfa Romeo,Guanyu Zhou,Valtteri Bottas,23,25,,,,,,0,
@@ -9621,8 +9621,6 @@ season,round,grand_prix,team,driver,teammate,age,prior_starts,finish,teammate_fi
 2023,19,Mexico City Grand Prix,Mercedes,Lewis Hamilton,George Russell,38,328,2,6,19.0,8.0,1,1,1
 2023,19,Mexico City Grand Prix,Red Bull,Max Verstappen,Sergio Pérez,26,181,,,,,,1,
 2023,19,Mexico City Grand Prix,Red Bull,Sergio Pérez,Max Verstappen,33,253,,,,,,0,
-2023,19,Mexico City Grand Prix,Williams,Alexander Albon,Logan Sargeant,27,77,,,,,,1,
-2023,19,Mexico City Grand Prix,Williams,Logan Sargeant,Alexander Albon,22,18,,,,,,0,
 2023,20,São Paulo Grand Prix,Alfa Romeo,Guanyu Zhou,Valtteri Bottas,24,41,,,,,,0,
 2023,20,São Paulo Grand Prix,Alfa Romeo,Valtteri Bottas,Guanyu Zhou,34,219,,,,,,1,
 2023,20,São Paulo Grand Prix,AlphaTauri,Daniel Ricciardo,Yuki Tsunoda,34,236,13,9,0.0,2.0,0,0,0
@@ -9681,8 +9679,8 @@ season,round,grand_prix,team,driver,teammate,age,prior_starts,finish,teammate_fi
 2023,22,Abu Dhabi Grand Prix,Mercedes,Lewis Hamilton,George Russell,38,331,9,3,2.0,15.0,0,0,0
 2023,22,Abu Dhabi Grand Prix,Red Bull,Max Verstappen,Sergio Pérez,26,184,1,4,26.0,12.0,1,1,1
 2023,22,Abu Dhabi Grand Prix,Red Bull,Sergio Pérez,Max Verstappen,33,256,4,1,12.0,26.0,0,0,0
-2023,22,Abu Dhabi Grand Prix,Williams,Alexander Albon,Logan Sargeant,27,80,14,16,0.0,0.0,1,1,1
-2023,22,Abu Dhabi Grand Prix,Williams,Logan Sargeant,Alexander Albon,22,21,16,14,0.0,0.0,0,0,0
+2023,22,Abu Dhabi Grand Prix,Williams,Alexander Albon,Logan Sargeant,27,80,14,16,0.0,0.0,1,,1
+2023,22,Abu Dhabi Grand Prix,Williams,Logan Sargeant,Alexander Albon,22,21,16,14,0.0,0.0,0,,0
 2024,1,Bahrain Grand Prix,Alpine F1 Team,Esteban Ocon,Pierre Gasly,27,133,17,18,0.0,0.0,1,1,1
 2024,1,Bahrain Grand Prix,Alpine F1 Team,Pierre Gasly,Esteban Ocon,28,130,18,17,0.0,0.0,0,0,1
 2024,1,Bahrain Grand Prix,Aston Martin,Fernando Alonso,Lance Stroll,42,377,9,10,2.0,1.0,1,1,1
@@ -9719,8 +9717,8 @@ season,round,grand_prix,team,driver,teammate,age,prior_starts,finish,teammate_fi
 2024,2,Saudi Arabian Grand Prix,RB F1 Team,Yuki Tsunoda,Daniel Ricciardo,23,65,15,16,0.0,0.0,1,1,1
 2024,2,Saudi Arabian Grand Prix,Red Bull,Max Verstappen,Sergio Pérez,26,186,1,2,25.0,18.0,1,1,1
 2024,2,Saudi Arabian Grand Prix,Red Bull,Sergio Pérez,Max Verstappen,34,258,2,1,18.0,25.0,0,0,1
-2024,2,Saudi Arabian Grand Prix,Sauber,Guanyu Zhou,Valtteri Bottas,24,45,18,17,0.0,0.0,0,0,1
-2024,2,Saudi Arabian Grand Prix,Sauber,Valtteri Bottas,Guanyu Zhou,34,223,17,18,0.0,0.0,1,1,1
+2024,2,Saudi Arabian Grand Prix,Sauber,Guanyu Zhou,Valtteri Bottas,24,45,18,17,0.0,0.0,0,,1
+2024,2,Saudi Arabian Grand Prix,Sauber,Valtteri Bottas,Guanyu Zhou,34,223,17,18,0.0,0.0,1,,1
 2024,2,Saudi Arabian Grand Prix,Williams,Alexander Albon,Logan Sargeant,27,82,11,14,0.0,0.0,1,1,1
 2024,2,Saudi Arabian Grand Prix,Williams,Logan Sargeant,Alexander Albon,23,23,14,11,0.0,0.0,0,0,0
 2024,3,Australian Grand Prix,Alpine F1 Team,Esteban Ocon,Pierre Gasly,27,135,16,13,0.0,0.0,0,1,0
@@ -9819,8 +9817,6 @@ season,round,grand_prix,team,driver,teammate,age,prior_starts,finish,teammate_fi
 2024,7,Emilia Romagna Grand Prix,Red Bull,Sergio Pérez,Max Verstappen,34,263,8,1,4.0,25.0,0,0,0
 2024,7,Emilia Romagna Grand Prix,Sauber,Guanyu Zhou,Valtteri Bottas,24,50,15,18,0.0,0.0,1,0,1
 2024,7,Emilia Romagna Grand Prix,Sauber,Valtteri Bottas,Guanyu Zhou,34,228,18,15,0.0,0.0,0,1,0
-2024,7,Emilia Romagna Grand Prix,Williams,Alexander Albon,Logan Sargeant,28,87,,,,,,1,
-2024,7,Emilia Romagna Grand Prix,Williams,Logan Sargeant,Alexander Albon,23,27,,,,,,0,
 2024,8,Monaco Grand Prix,Alpine F1 Team,Esteban Ocon,Pierre Gasly,27,140,,,,,,0,
 2024,8,Monaco Grand Prix,Alpine F1 Team,Pierre Gasly,Esteban Ocon,28,137,,,,,,1,
 2024,8,Monaco Grand Prix,Aston Martin,Fernando Alonso,Lance Stroll,42,384,11,14,0.0,0.0,1,0,1
@@ -10433,8 +10429,8 @@ season,round,grand_prix,team,driver,teammate,age,prior_starts,finish,teammate_fi
 2025,14,Hungarian Grand Prix,Williams,Carlos Sainz,Alexander Albon,30,218,14,15,0.0,0.0,1,1,1
 2025,15,Dutch Grand Prix,Alpine F1 Team,Franco Colapinto,Pierre Gasly,22,16,11,17,0.0,0.0,1,0,1
 2025,15,Dutch Grand Prix,Alpine F1 Team,Pierre Gasly,Franco Colapinto,29,167,17,11,0.0,0.0,0,1,0
-2025,15,Dutch Grand Prix,Aston Martin,Fernando Alonso,Lance Stroll,44,415,8,7,4.0,6.0,0,1,1
-2025,15,Dutch Grand Prix,Aston Martin,Lance Stroll,Fernando Alonso,26,179,7,8,6.0,4.0,1,0,1
+2025,15,Dutch Grand Prix,Aston Martin,Fernando Alonso,Lance Stroll,44,415,8,7,4.0,6.0,0,,1
+2025,15,Dutch Grand Prix,Aston Martin,Lance Stroll,Fernando Alonso,26,179,7,8,6.0,4.0,1,,1
 2025,15,Dutch Grand Prix,Ferrari,Charles Leclerc,Lewis Hamilton,27,161,,,,,,1,
 2025,15,Dutch Grand Prix,Ferrari,Lewis Hamilton,Charles Leclerc,40,370,,,,,,0,
 2025,15,Dutch Grand Prix,Haas F1 Team,Esteban Ocon,Oliver Bearman,28,170,10,6,1.0,8.0,0,1,0

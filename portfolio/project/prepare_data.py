@@ -4,6 +4,15 @@ Download the delayed CSV ZIP from https://api.jolpi.ca/data/dumps/download/
 and run: python prepare_data.py path/to/dump.zip
 Snapshot used for the coursework (SHA-256):
 4782ab6eafefbbba5364b1280a5a77dc517f43c91b1df8a19b3cfd91303cd741
+
+One output row represents one driver against one teammate in a single GP.
+Each pairing appears twice, once from each driver's perspective. Race measures
+require two finishers (status 0 or 1, including cars lapped at the flag).
+Qualifying eligibility is independent of race eligibility. Only GP qualifying
+counts, and each driver needs a recorded, non-deleted session-best lap. Early
+seasons have incomplete qualifying coverage. An empty outcome is missing.
+Age is completed years on race day. Prior starts include starts before 1996.
+The displayed career window ends in 2025 even for drivers still racing.
 """
 
 import argparse
@@ -11,6 +20,7 @@ import csv
 import hashlib
 import io
 import itertools
+import json
 import zipfile
 from collections import defaultdict
 from datetime import date
@@ -85,7 +95,8 @@ def observations(archive):
     times = {}
     for lap in table(archive, "lap"):
         entry_id = lap["session_entry_id"]
-        if entry_id in qualifying_ids and lap["time"] and lap["is_deleted"] == "f":
+        if (entry_id in qualifying_ids and lap["time"] and lap["is_deleted"] == "f"
+                and lap["is_entry_fastest_lap"] == "t"):
             hours, minutes, seconds = lap["time"].split(":")
             ms = round(1000 * (int(hours) * 3600 + int(minutes) * 60 + float(seconds)))
             if ms > 0:
@@ -148,6 +159,23 @@ def main():
         writer = csv.DictWriter(out, fieldnames=rows[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    # Inline the CSV in a followed Litvis document so the preview also works
+    # after unzipping, without a web server or permission to fetch file:// URLs.
+    numbers = [key for key in rows[0] if key not in ("grand_prix", "team", "driver", "teammate")]
+    numeric_fields = ", ".join(json.dumps(key) for key in numbers)
+    driver_names = ", ".join(json.dumps(name, ensure_ascii=False)
+                             for name in sorted({r["driver"] for r in rows}))
+    csv_text = target.read_text(encoding="utf-8").rstrip("\n")
+    target.with_name("teammate_data.md").write_text(
+        "---\nid: litvis\nnarrative-schemas:\n  - ../../lectures/narrative-schemas/project.yml\n"
+        "elm:\n  dependencies:\n    gicentre/elm-vegalite: latest\n"
+        "    elm/json: latest\n---\n\n```elm {l=hidden}\nimport Json.Encode\n"
+        "import VegaLite exposing (..)\n```\n\n```elm {l=hidden}\n"
+        f"driverNames : List String\ndriverNames =\n    [ {driver_names} ]\n\n\n"
+        "observations : Data\nobservations =\n    dataFromJson (Json.Encode.string observationsCsv)\n"
+        f"        [ csv, parse (List.map (\\field -> ( field, foNum )) [ {numeric_fields} ]) ]\n\n\n"
+        f'observationsCsv : String\nobservationsCsv =\n    """{csv_text}"""\n```\n',
+        encoding="utf-8")
     print(f"{len(rows):,} driver observations saved to {target.name}")
     print("Source ZIP SHA-256:", hashlib.sha256(args.dump.read_bytes()).hexdigest())
 
